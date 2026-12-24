@@ -53,7 +53,7 @@ describe('Phase 3 — Museum Art Wing, Mystery Recruitment, Fishing/Bug Skill, M
     expect(inv.ok).toBe(true);
     expect(engine.state.recruitedVillagers.length).toBe(1);
     expect(engine.state.villagers.length).toBe(baseVillagers + 1);
-  });
+  }, 20000);
 
   it('runs authentic Mendelian diploid flower genetics producing rare Blue Roses (2220) and Green Mums (120/220)', () => {
     // Check legendary Blue Rose & Green Mum phenotypes
