@@ -1,0 +1,32 @@
+{
+  "name": "animal-crossing-pugs",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "qa:sim": "vite-node qa/sim.ts",
+    "qa:fuzz": "vite-node qa/fuzz.ts",
+    "qa:e2e": "node qa/e2e.mjs",
+    "qa:screenshots": "node qa/screenshots.mjs"
+  },
+  "dependencies": {
+    "n8ao": "^2.1.2",
+    "postprocessing": "^6.39.6",
+    "three": "^0.172.0",
+    "tone": "^15.1.22"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/three": "^0.172.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
